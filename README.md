@@ -58,6 +58,7 @@ Meu objetivo é crescer como desenvolvedor, contribuir com entregas consistentes
 
 ### 💡 Projetos em Destaque
 
-* **CRUD Task List (Full Stack):** Aplicação de gerenciamento de tarefas com autenticação JWT, isolamento de dados por usuário, testes automatizados com Jest/Supertest, documentação com Swagger/OpenAPI, Docker/Docker Compose e deploy em instância AWS EC2 com Nginx.
-* **Sistema de Padaria (Projeto Acadêmico):** Atuação em front-end com Next.js e React e modelagem/configuração de banco de dados relacional PostgreSQL (Supabase) em ambiente conteinerizado.
+* **Comparador de Fretes & Integração Bling API v3 (Brasil Balanças):** Middleware em Node.js integrado à Bling API v3 (OAuth 2.0, webhooks e tratamento de *rate limit*) para consulta de pedidos/produtos e comparação de cotações de frete entre transportadoras em uma única tela, eliminando redigitação manual e operando em ambiente conteinerizado com Docker.
+* **CRUD Task List (Full Stack):** Aplicação de gerenciamento de tarefas com autenticação JWT, isolamento de dados por usuário, testes automatizados com Jest/Supertest, documentação de API (Swagger/OpenAPI), conteinerização com Docker/Docker Compose e deploy em instância AWS EC2 com Nginx.
+* **Sistema de Padaria (Projeto Acadêmico):** Atuação em front-end com Next.js e React e modelagem/configuração do banco de dados relacional PostgreSQL (Supabase) em ambiente conteinerizado.
 * **Task Manager SPA & API de Cadastro de Usuários:** Aplicações focadas em componentização, persistência de dados, rotas RESTful, modelagem NoSQL com Mongoose e boas práticas de desenvolvimento.
